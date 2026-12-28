@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-chaos"
+version = "0.1.0"
+description = "Chaos Monkey for AI Agent & MCP Tool Loops: deterministic fault injection, trajectory grading, and harness resilience benchmarks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Susilganth" }]
+keywords = ["llm", "agents", "chaos-engineering", "evals", "mcp", "reliability"]
+dependencies = []
+
+[project.scripts]
+agent-chaos = "agent_chaos.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
